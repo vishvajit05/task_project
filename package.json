@@ -1,0 +1,14 @@
+{
+    "name": "taskflow-fullstack",
+    "version": "1.0.0",
+    "description": "Premium fullstack task management application",
+    "private": true,
+    "scripts": {
+        "server": "cd server && npm start",
+        "client": "cd client && npm run dev",
+        "build": "npm run install-all && cd client && npm run build",
+        "install-all": "cd server && npm install && cd ../client && npm install",
+        "start": "npm run build && npm run server",
+        "heroku-postbuild": "cd client && npm install && npm run build"
+    }
+}
